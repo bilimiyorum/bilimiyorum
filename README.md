@@ -13,3 +13,4 @@ Open-source Turkish translation and localization work across desktop apps, brows
 | MultiReplace (Notepad++ plugin) | GitHub | Turkish localization |
 | ComparePlus (Notepad++ plugin) | GitHub | Turkish localization |
 | KeePassOTP (KeePass 2 plugin) | GitHub | Turkish localization |
+| KeePass 2 | keepass.info (`Turkish.lngx`) | Turkish localization & `keepass-turkish` |
